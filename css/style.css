@@ -1,0 +1,247 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;700&display=swap");
+/* 
+font-family: 'Open Sans', sans-serif; 
+font-family: 'Roboto Slab', serif;*/
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  font-size: 24pt;
+}
+h3 {
+  margin: 10px 0;
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  font-size: 18pt;
+}
+
+p {
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  font-size: 15pt;
+}
+body {
+  position: relative;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 15pt;
+}
+.navbar .navbar-nav .nav-item .nav-link.active {
+  color: rgb(255, 119, 0);
+}
+.navbar .navbar-nav .nav-item .nav-link.active:hover {
+  color: rgb(255, 153, 0);
+  border-bottom: 4px solid rgb(255, 153, 0);
+}
+.navbar .navbar-nav .nav-item .nav-link:hover {
+  color: rgb(255, 119, 0);
+  border-bottom: 4px solid rgb(111, 0, 0);
+}
+.navbar-light .navbar-brand {
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 24pt;
+  background-image: url(../images/wisdompetlogo.svg);
+  background-repeat: no-repeat;
+  padding-left: 110px;
+}
+.navbar-light .navbar-brand:hover {
+  color: rgb(255, 255, 255);
+}
+.subhead {
+  font-family: "Open Sans", "Roboto Slab";
+  font-weight: 300;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 16pt;
+  display: block;
+}
+#mission {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 400px;
+  border-top: 20px solid rgba(238, 200, 86, 0.5);
+  background-color: rgb(228, 218, 157);
+  background-image: -webkit-linear-gradient(
+    270deg,
+    rgb(238, 240, 136) 0%,
+    rgb(129, 154, 43) 100%
+  );
+  background-image: -moz-linear-gradient(
+    270deg,
+    rgb(238, 240, 136) 0%,
+    rgb(129, 154, 43) 100%
+  );
+  background-image: -o-linear-gradient(
+    270deg,
+    rgb(238, 240, 136) 0%,
+    rgb(129, 154, 43) 100%
+  );
+  background-image: linear-gradient(
+    180deg,
+    rgb(238, 240, 136) 0%,
+    rgb(129, 154, 43) 100%
+  );
+}
+/* mission page */
+
+#services {
+  text-align: center;
+  padding: 30px 0;
+}
+article {
+  margin-bottom: 15px;
+}
+#services img {
+  max-width: 80px;
+}
+/* staff page */
+
+#staff {
+  padding: 40px;
+  background-color: rgb(228, 218, 157);
+  background-image: -webkit-linear-gradient(
+    270deg,
+    rgb(228, 210, 157) 0%,
+    rgb(205, 174, 80) 100%
+  );
+  background-image: -moz-linear-gradient(
+    270deg,
+    rgb(228, 210, 157) 0%,
+    rgb(2205, 174, 80) 100%
+  );
+  background-image: -o-linear-gradient(
+    270deg,
+    rgb(228, 210, 157) 0%,
+    rgb(205, 174, 80) 100%
+  );
+  background-image: linear-gradient(
+    180deg,
+    rgb(228, 210, 157) 0%,
+    rgb(205, 174, 80) 100%
+  );
+}
+
+#staff h3 {
+  font-weight: 700;
+  color: rgb(104, 35, 0);
+}
+
+#staff img {
+  max-width: 100%;
+  border-radius: 50%;
+}
+.doctor {
+  margin-bottom: 40px;
+}
+
+/* testimonials page */
+
+#janeh {
+  background: url(../images/testimonial-janeh.jpg);
+  background-size: cover;
+  background-position-x: center;
+}
+#mcphersons {
+  background: url(../images/testimonial-mcphersons.jpg);
+  background-size: cover;
+  background-position-x: center;
+}
+#johnb {
+  background: url(../images/testimonial-johnb.jpg);
+  background-size: cover;
+  background-position-x: center;
+}
+#lorraines {
+  background: url(../images/testimonial-lorraines.jpg);
+  background-size: cover;
+  background-position-x: center;
+}
+#testimonials h2 {
+  display: none;
+}
+.customer {
+  display: none;
+}
+blockquote {
+  min-height: 500px;
+  position: relative;
+  margin-bottom: 0;
+}
+.quote {
+  width: 75%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 15px 5%;
+  border-top-right-radius: 40px;
+}
+.quote:hover {
+  background-color: rgba(245, 247, 132, 0.6);
+}
+.intro {
+  font-family: "Roboto Slab", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14pt;
+  color: rgb(0, 0, 0);
+}
+.intro::after {
+  content: "...";
+}
+.quote:hover .intro::after {
+  content: "";
+}
+.more {
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0;
+  color: rgb(0, 0, 0);
+  display: block;
+  line-height: 135%;
+}
+.quote:hover .more {
+  font-size: 13pt;
+}
+footer {
+  padding: 30px 0;
+  font-size: 14pt;
+  font-family: "Roboto Slab", serif;
+  font-style: normal;
+  color: rgb(254, 254, 254);
+  font-weight: 400;
+  background-color: rgb(3, 99, 88);
+}
+footer p {
+  color: rgb(254, 254, 254);
+}
+.phone {
+  font-size: 20pt;
+  font-family: "Roboto Slab", serif;
+  font-style: normal;
+  color: rgb(253, 244, 124);
+  font-weight: 400;
+}
+footer a {
+  color: rgb(253, 244, 124);
+  text-decoration: none;
+}
+footer a:hover {
+  color: rgb(252, 187, 97);
+}
